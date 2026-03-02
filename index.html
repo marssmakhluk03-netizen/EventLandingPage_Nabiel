@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NabilJogjaShop</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #6C63FF, #3F3DFF);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+header p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #FF6584;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff3c64;
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+.features, .speakers, .pricing {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.card img {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 28px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.countdown {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #6C63FF;
+}
+
+form {
+    display: grid;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input, select {
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Jual Hoodie Dan Kaos</h1>
+    <p>Harga Murah, Kualitas Premium, Bahannya Tebal, Dan Nyaman Di Pakai</p>
+    <a href="#daftar" class="btn">DAFTAR SEKARANG</a>
+    <div class="countdown" id="countdown"></div>
+</header>
+
+<section>
+    <h2 class="section-title">Beli Sekarang</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Bisa Di Pakai</h3>
+            <p>Laki-Laki Dan Perempuan.</p>
+        </div>
+        <div class="card">
+            <h3>Sudah Terjamin</h3>
+            <p>Kualitas Premium, Dan Ori.</p>
+        </div>
+        <div class="card">
+            <h3>Bonus Eksklusif</h3>
+            <p>Beli Sebanyak-Banyaknya Dan Dapatkan Diskon Besar-Besaran</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Profil</h2>
+    <div class="speakers">
+        <div class="card">
+            <img src="https://via.placeholder.com/100" alt="">
+            <h3>Nabil EL</h3>
+            <p>CEO NabilJogjaShop</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/100" alt="">
+            <h3>Rendi Deviandra</h3>
+            <p>Marketing Hoodie Dan Kaos</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/100" alt="">
+            <h3>Ikhwan Rasyid</h3>
+            <p>Packing Hoodie Dan Kaos</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Harga Hoodie Dan Kaos</h2>
+    <div class="pricing">
+        <div class="card">
+            <h3>Early Bird</h3>
+            <div class="price">Rp199.000</div>
+            <a href="#daftar" class="btn">Pilih</a>
+        </div>
+        <div class="card">
+            <h3>Regular</h3>
+            <div class="price">Rp399.000</div>
+            <a href="#daftar" class="btn">Pilih</a>
+        </div>
+        <div class="card">
+            <h3>VIP</h3>
+            <div class="price">Rp599.000</div>
+            <a href="#daftar" class="btn">Pilih</a>
+        </div>
+    </div>
+</section>
+
+<section id="daftar">
+    <h2 class="section-title">Daftar Pembelian</h2>
+    <form>
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="No. WhatsApp" required>
+        <select required>
+            <option value="">Pilih Harga Hoodie Dan Kaos</option>
+            <option>Early Bird</option>
+            <option>Regular</option>
+            <option>VIP</option>
+        </select>
+        <button class="btn">Daftar Sekarang</button>
+    </form>
+</section>
+
+<footer>
+    Nabil EL Majdi Haq XII RPL © 2026 | Rekayasa Perangkat Lunak SMK Muhiyo. All Rights Reserved.
+</footer>
+
+<script>
+// Countdown
+var countDownDate = new Date("Apr 25, 2026 09:00:00").getTime();
+var x = setInterval(function() {
+  var now = new Date().getTime();
+  var distance = countDownDate - now;
+
+  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  document.getElementById("countdown").innerHTML =
+  "Mulai dalam: " + days + " Hari " + hours + " Jam "
+  + minutes + " Menit " + seconds + " Detik";
+
+  if (distance < 0) {
+    clearInterval(x);
+    document.getElementById("countdown").innerHTML = "EVENT TELAH DIMULAI";
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
